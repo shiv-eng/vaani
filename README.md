@@ -1,5 +1,7 @@
 # Vaani
 
+[![Android CI](https://github.com/shiv-eng/vaani/actions/workflows/android.yml/badge.svg)](https://github.com/shiv-eng/vaani/actions/workflows/android.yml)
+
 <a href="https://play.google.com/store/apps/details?id=com.quietstack.vaani"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 
 A voice recorder for Android that also transcribes what you said — entirely
